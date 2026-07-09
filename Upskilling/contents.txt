@@ -1,0 +1,537 @@
+CSHARP.doc
+
+1. Introduction to .NET
+
+• What is .NET
+• History
+• Versions
+• .NET Framework
+• .NET Core
+• .NET 5+
+• Architecture
+• CLR
+• CTS
+• CLS
+• IL Code
+• JIT Compiler
+• Assemblies
+• Namespaces
+
+2. C# Basics
+
+Variables
+Constants
+Data Types
+Identifiers
+Keywords
+Operators
+Expressions
+Input Output
+Comments
+
+3. Control Statements
+
+if
+else
+switch
+for
+while
+do while
+foreach
+break
+continue
+goto
+
+4. Methods
+
+Method Declaration
+Parameters
+Return Type
+Method Overloading
+Passing Parameters
+ref
+out
+params
+optional parameters
+named parameters
+
+5. Arrays
+
+Single
+Multi-dimensional
+Jagged
+Array methods
+
+6. Strings
+
+String
+StringBuilder
+Formatting
+Manipulation
+
+7. Object Oriented Programming
+
+Classes
+Objects
+Constructors
+Destructor
+Inheritance
+Polymorphism
+Encapsulation
+Abstraction
+
+8. Properties
+
+Getter
+Setter
+Auto Properties
+
+9. Static
+
+Static Variables
+Static Methods
+Static Constructor
+Static Class
+
+10. Access Modifiers
+
+public
+private
+protected
+internal
+protected internal
+private protected
+
+11. Interfaces
+
+Definition
+Example
+Multiple Interfaces
+
+12. Abstract Classes
+
+Definition
+Differences
+
+13. Delegates
+
+Single Cast
+Multicast
+Anonymous
+
+14. Events
+
+Publisher Subscriber
+
+15. Lambda Expressions
+
+16. Anonymous Methods
+
+17. Exception Handling
+
+18. File Handling
+
+19. Generics
+
+20. Nullable Types
+
+21. Boxing and Unboxing
+
+22. Type Casting
+
+23. Enums
+
+24. Struct
+
+25. Record
+
+26. Tuples
+
+27. Reflection
+
+28. Attributes
+
+29. Garbage Collection
+
+30. IDisposable
+
+31. using Statement
+
+32. Memory Management
+
+33. Interview Questions
+
+34. Coding Programs
+
+35. Summary Notes
+
+
+
+
+OOP.doc 
+
+
+What is OOP
+
+Class
+
+Object
+
+Constructor
+
+Destructor
+
+Inheritance
+
+Types of inheritance
+
+Polymorphism
+
+Compile Time
+
+Run Time
+
+Abstraction
+
+Interfaces
+
+Abstract Class
+
+Encapsulation
+
+Access Modifiers
+
+SOLID Principles
+
+Association
+
+Aggregation
+
+Composition
+
+Dependency
+
+Real-world Examples
+
+Interview Questions
+
+Programs
+
+Differences
+
+Memory diagrams    
+
+
+
+
+------------------
+
+
+Collections.docx
+
+
+
+Collections Overview
+
+ArrayList
+
+List<T>
+
+LinkedList
+
+Queue
+
+Stack
+
+HashSet
+
+SortedSet
+
+Dictionary
+
+SortedDictionary
+
+Hashtable
+
+Concurrent Collections
+
+Generic Collections
+
+Collection Interfaces
+
+IEnumerator
+
+IEnumerable
+
+Complexities
+
+Internal Working
+
+Comparison Tables
+
+Programs
+
+Interview Questions
+
+
+
+
+------------------------
+
+
+
+
+LINQ.docx
+
+
+Introduction
+
+Why LINQ
+
+Architecture
+
+Query Syntax
+
+Method Syntax
+
+Lambda Expressions
+
+Deferred Execution
+
+Immediate Execution
+
+Filtering
+
+Projection
+
+Sorting
+
+Grouping
+
+Aggregation
+
+Join
+
+GroupJoin
+
+Inner Join
+
+Left Join
+
+Cross Join
+
+Union
+
+Intersect
+
+Except
+
+Distinct
+
+Take
+
+Skip
+
+SelectMany
+
+Zip
+
+Chunk
+
+Custom LINQ
+
+Performance
+
+Programs
+
+Interview Questions 
+
+
+
+-------------------------
+
+
+Exception Handling.docx 
+
+
+
+Exception
+
+Hierarchy
+
+Try
+
+Catch
+
+Finally
+
+Throw
+
+Throw vs Throw Ex
+
+Custom Exceptions
+
+Best Practices
+
+Interview Questions
+
+Programs 
+
+
+
+-----------------------
+
+Multithreading.docx
+
+
+Process
+
+Thread
+
+Thread Lifecycle
+
+Creating Threads
+
+Thread Class
+
+Task Parallel Library
+
+Async Await
+
+Parallel Programming
+
+Synchronization
+
+Lock
+
+Mutex
+
+Semaphore
+
+Deadlock
+
+Race Condition
+
+Cancellation Token
+
+Interview Questions
+
+Programs
+
+
+---------------------------------
+
+ADO.NET.docx
+
+
+
+Architecture
+
+Connected Model
+
+Disconnected Model
+
+Connection
+
+Command
+
+DataReader
+
+DataAdapter
+
+DataSet
+
+DataTable
+
+ExecuteReader
+
+ExecuteScalar
+
+ExecuteNonQuery
+
+Stored Procedures
+
+Transactions
+
+CRUD
+
+Programs
+
+Interview Questions
+
+---------------------
+
+Security.docx
+
+
+Authentication
+
+Authorization
+
+Identity
+
+JWT
+
+Cookies
+
+Sessions
+
+HTTPS
+
+Encryption
+
+Hashing
+
+SQL Injection
+
+XSS
+
+CSRF
+
+OWASP Top 10
+
+Password Hashing
+
+Role Based Security
+
+Interview Questions
+
+
+-------------------
+
+Mini Projects.docx
+
+
+Employee Management
+
+Student Portal
+
+Hospital Management
+
+Library System
+
+Inventory System
+
+Online Banking
+
+Hotel Booking
+
+Expense Tracker
+
+Each includes:
+
+Architecture
+
+Database
+
+ER Diagram
+
+Features
+
+Interview Explanation
+
+Possible Questions 
+
+
+-------------------------
+

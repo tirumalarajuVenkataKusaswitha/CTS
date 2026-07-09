@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Management Portal</h1>
+        <img src="https://via.placeholder.com/150" alt="College Logo">
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#register">Register</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Section -->
+        <section id="home">
+            <h2>About Portal</h2>
+            <p>
+                This portal allows students to register for courses,
+                view information and access learning resources.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Courses Section -->
+        <section id="courses">
+            <h2>Available Courses</h2>
+
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Bootstrap</li>
+                <li>jQuery</li>
+            </ul>
+
+            <table border="1">
+                <tr>
+                    <th>Course</th>
+                    <th>Duration</th>
+                    <th>Level</th>
+                </tr>
+
+                <tr>
+                    <td>HTML5</td>
+                    <td>4 Weeks</td>
+                    <td>Beginner</td>
+                </tr>
+
+                <tr>
+                    <td>CSS3</td>
+                    <td>4 Weeks</td>
+                    <td>Beginner</td>
+                </tr>
+
+                <tr>
+                    <td>JavaScript</td>
+                    <td>8 Weeks</td>
+                    <td>Intermediate</td>
+                </tr>
+
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Registration Form -->
+        <section id="register">
+            <h2>Student Registration</h2>
+
+            <form>
+
+                <label>Full Name:</label>
+                <input type="text" required>
+                <br><br>
+
+                <label>Email:</label>
+                <input type="email" required>
+                <br><br>
+
+                <label>Password:</label>
+                <input type="password" required>
+                <br><br>
+
+                <label>Phone:</label>
+                <input type="tel">
+                <br><br>
+
+                <label>DOB:</label>
+                <input type="date">
+                <br><br>
+
+                <label>Gender:</label>
+
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+
+                <br><br>
+
+                <label>Select Course:</label>
+
+                <select>
+                    <option>HTML5</option>
+                    <option>CSS3</option>
+                    <option>JavaScript</option>
+                    <option>Bootstrap</option>
+                    <option>jQuery</option>
+                </select>
+
+                <br><br>
+
+                <label>Address:</label>
+                <textarea rows="4" cols="30"></textarea>
+
+                <br><br>
+
+                <input type="checkbox">
+                I accept terms and conditions
+
+                <br><br>
+
+                <button type="submit">
+                    Register
+                </button>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <!-- Multimedia Section -->
+        <section>
+            <h2>Learning Resources</h2>
+
+            <h3>Audio</h3>
+
+            <audio controls>
+                <source src="sample.mp3">
+            </audio>
+
+            <h3>Video</h3>
+
+            <video controls width="400">
+                <source src="sample.mp4">
+            </video>
+
+        </section>
+
+        <hr>
+
+        <!-- Aside -->
+        <aside>
+            <h3>Announcements</h3>
+
+            <ol>
+                <li>Admissions Open</li>
+                <li>JavaScript Workshop</li>
+                <li>Placement Training</li>
+            </ol>
+        </aside>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>© 2026 Student Portal</p>
+
+        <p>
+            Email:
+            <a href="mailto:info@college.com">
+                info@college.com
+            </a>
+        </p>
+    </footer>
+
+</body>
+</html>

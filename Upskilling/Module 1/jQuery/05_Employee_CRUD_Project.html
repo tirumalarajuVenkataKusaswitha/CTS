@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Employee CRUD</title>
+
+<script src=
+"https://code.jquery.com/jquery-3.7.1.min.js">
+</script>
+
+<style>
+
+body{
+    font-family:Arial;
+    width:800px;
+    margin:auto;
+    padding:20px;
+}
+
+input{
+    padding:10px;
+    margin:5px;
+}
+
+button{
+    padding:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th,td{
+    border:1px solid black;
+    padding:10px;
+    text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Employee Management System</h1>
+
+<input
+type="text"
+id="name"
+placeholder="Employee Name">
+
+<input
+type="text"
+id="department"
+placeholder="Department">
+
+<button id="addBtn">
+Add Employee
+</button>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Name</th>
+<th>Department</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="employeeTable">
+
+</tbody>
+
+</table>
+
+<script>
+
+let employees = [];
+let idCounter = 1;
+
+$("#addBtn").click(function(){
+
+    let name =
+    $("#name").val();
+
+    let department =
+    $("#department").val();
+
+    if(
+        name === "" ||
+        department === ""
+    ){
+        alert("Fill all fields");
+        return;
+    }
+
+    employees.push({
+
+        id:idCounter++,
+        name:name,
+        department:department
+
+    });
+
+    renderTable();
+
+    $("#name").val("");
+    $("#department").val("");
+
+});
+
+function renderTable(){
+
+    $("#employeeTable").empty();
+
+    employees.forEach(emp => {
+
+        $("#employeeTable").append(
+
+        `<tr>
+
+            <td>${emp.id}</td>
+
+            <td>${emp.name}</td>
+
+            <td>${emp.department}</td>
+
+            <td>
+
+                <button
+                onclick="editEmployee(${emp.id})">
+
+                Edit
+
+                </button>
+
+                <button
+                onclick="deleteEmployee(${emp.id})">
+
+                Delete
+
+                </button>
+
+            </td>
+
+        </tr>`
+
+        );
+
+    });
+
+}
+
+function deleteEmployee(id){
+
+    employees =
+    employees.filter(
+    emp => emp.id !== id
+    );
+
+    $("#employeeTable")
+    .fadeOut(200)
+    .fadeIn(200);
+
+    renderTable();
+
+}
+
+function editEmployee(id){
+
+    let employee =
+    employees.find(
+    emp => emp.id === id
+    );
+
+    let newName =
+    prompt(
+    "Enter New Name",
+    employee.name
+    );
+
+    let newDept =
+    prompt(
+    "Enter Department",
+    employee.department
+    );
+
+    if(newName && newDept){
+
+        employee.name =
+        newName;
+
+        employee.department =
+        newDept;
+
+        renderTable();
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>

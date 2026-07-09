@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ToDo App</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    max-width:600px;
+    margin:auto;
+    padding:20px;
+}
+
+input{
+    width:70%;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+}
+
+li{
+    margin:10px 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>ToDo Application</h1>
+
+<input
+id="taskInput"
+type="text"
+placeholder="Enter task">
+
+<button onclick="addTask()">
+Add
+</button>
+
+<ul id="taskList"></ul>
+
+<script>
+
+let tasks =
+JSON.parse(
+localStorage.getItem("tasks")
+) || [];
+
+renderTasks();
+
+function addTask(){
+
+    let input =
+    document.getElementById(
+    "taskInput"
+    );
+
+    let taskText =
+    input.value.trim();
+
+    if(taskText===""){
+        return;
+    }
+
+    let task = {
+        id:Date.now(),
+        text:taskText
+    };
+
+    tasks.push(task);
+
+    saveTasks();
+
+    input.value="";
+
+    renderTasks();
+}
+
+function renderTasks(){
+
+    let list =
+    document.getElementById(
+    "taskList"
+    );
+
+    list.innerHTML="";
+
+    tasks.forEach(task => {
+
+        let li =
+        document.createElement("li");
+
+        li.innerHTML = `
+        ${task.text}
+        <button
+        onclick="deleteTask(${task.id})">
+        Delete
+        </button>
+        `;
+
+        list.appendChild(li);
+
+    });
+
+}
+
+function deleteTask(id){
+
+    tasks =
+    tasks.filter(
+    task => task.id !== id
+    );
+
+    saveTasks();
+
+    renderTasks();
+}
+
+function saveTasks(){
+
+    localStorage.setItem(
+    "tasks",
+    JSON.stringify(tasks)
+    );
+
+}
+
+</script>
+
+</body>
+</html>
