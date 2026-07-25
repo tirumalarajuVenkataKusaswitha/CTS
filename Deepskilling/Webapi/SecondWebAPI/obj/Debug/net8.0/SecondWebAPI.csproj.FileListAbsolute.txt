@@ -1,0 +1,14 @@
+C:\Users\kusas\DotNetLabs\SecondWebAPI\bin\Debug\net8.0\SecondWebAPI.exe
+C:\Users\kusas\DotNetLabs\SecondWebAPI\bin\Debug\net8.0\SecondWebAPI.dll
+C:\Users\kusas\DotNetLabs\SecondWebAPI\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\kusas\DotNetLabs\SecondWebAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\kusas\DotNetLabs\SecondWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\kusas\DotNetLabs\SecondWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\kusas\DotNetLabs\SecondWebAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\kusas\DotNetLabs\SecondWebAPI\obj\Debug\net8.0\SecondWebAPI.csproj.AssemblyReference.cache
+C:\Users\kusas\DotNetLabs\SecondWebAPI\obj\Debug\net8.0\SecondWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kusas\DotNetLabs\SecondWebAPI\obj\Debug\net8.0\SecondWebAPI.AssemblyInfoInputs.cache
+C:\Users\kusas\DotNetLabs\SecondWebAPI\obj\Debug\net8.0\SecondWebAPI.AssemblyInfo.cs
+C:\Users\kusas\DotNetLabs\SecondWebAPI\obj\Debug\net8.0\SecondWebAPI.csproj.CoreCompileInputs.cache
+C:\Users\kusas\DotNetLabs\SecondWebAPI\obj\Debug\net8.0\SecondWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\kusas\DotNetLabs\SecondWebAPI\obj\Debug\net8.0\SecondWebAPI.MvcApplicationPartsAssemblyInfo.cache

@@ -1,0 +1,41 @@
+<div class="home-container">
+
+  <!-- Interpolation -->
+  <h1>{{ portalName }}</h1>
+
+  <p>
+    Manage your courses, enroll in new courses, and monitor your academic progress.
+  </p>
+
+  <p><strong>Available Courses:</strong> {{ availableCourses }}</p>
+
+  <!-- Property Binding + Event Binding -->
+  <button
+      [disabled]="!isPortalActive"
+      (click)="onEnrollClick()">
+      Enroll Now
+  </button>
+
+  <br><br>
+
+  <p>{{ message }}</p>
+
+  <hr>
+
+  <!-- Two-Way Binding -->
+
+  <input
+      type="text"
+      placeholder="Search Course"
+      [(ngModel)]="searchTerm">
+
+  <p>Searching for: {{ searchTerm }}</p>
+
+  <!--
+      [disabled] is one-way binding (Component → DOM)
+
+      [(ngModel)] is two-way binding
+      (DOM ↔ Component)
+  -->
+
+</div>

@@ -1,0 +1,29 @@
+angular.json
+Contains Angular project configuration such as build, serve, assets, styles, and scripts.
+
+tsconfig.json
+Base TypeScript configuration for the project.
+
+tsconfig.app.json
+TypeScript configuration specific to the Angular application.
+
+package.json
+Contains project metadata, dependencies, and npm scripts.
+
+src/main.ts
+Entry point of the Angular application.
+
+src/app/app.config.ts
+Contains application-wide providers and configuration for standalone Angular.
+
+src/app/app.ts
+Root component of the Angular application.
+
+src/index.html
+Main HTML page loaded by the browser.
+
+maximumWarning:
+Displays a warning when the bundle size exceeds the specified limit.
+
+maximumError:
+Stops the build if the bundle size exceeds the specified limit.

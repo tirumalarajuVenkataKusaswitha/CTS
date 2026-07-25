@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "R1pQLC4jdaM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kusas\\DotNetLabs\\SixthWebAPI\\SixthWebAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kusas\\.nuget\\packages\\confluent.kafka\\2.15.0\\confluent.kafka.2.15.0.nupkg.sha512",
+    "C:\\Users\\kusas\\.nuget\\packages\\librdkafka.redist\\2.15.0\\librdkafka.redist.2.15.0.nupkg.sha512"
+  ],
+  "logs": []
+}
